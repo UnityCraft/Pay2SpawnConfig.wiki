@@ -1,5 +1,11 @@
 By Donating / Tipping via the Donation / Tip Link you can make things in this list happen.
- 
+
+Donation links:
+- [Sataana](http://www.supportthestream.com/u/sataana) 
+- [Nite97m](https://imraising.tv/u/nitehawk)
+- [FavreMySabre](http://www.supportthestream.com/u/favremysabre)
+- [CoachWrayMC](https://imraising.tv/u/coachwraymc)
+
 Budget:
 
 | Price | Effect |
