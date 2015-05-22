@@ -16,57 +16,57 @@ Budget:
 | $1.50 | Kick stramer from server |
 | $2.00 | Random Weather Change |
 
-
 Helpful:
-- Give a stack of food                                                    $3.50
-- Place a Jukebox + Spawn a Record                                        $4.-
-- Spawn a Enchanted Leather Armour Set                                    $5.50
-- Spawn a Villager                                                        $6.75
-- Spawn a Variety of Horses                                               $6.95
-- Spawn in a Draconic Armour Set                                          $7.50
-- Spawn all Vanilla MineCraft Passive Mobs                                $8.-
-- Give the Streamer 60 Seconds of Creative Flight                         $9.-
-- Spawn in a Draconic Tool Set                                            $12.50
-- Give Streamer 25 Million RF                                             $13.-
+| $3.50 | Give a stack of food |
+| $4.00 | Place a Jukebox + Spawn a Record |
+| $5.50 | Spawn a Enchanted Leather Armour Set |
+| $6.75 | Spawn a Villager |
+| $6.95 | Spawn a Variety of Horses |
+| $7.50 | Spawn in a Draconic Armour Set |
+| $8.00 | Spawn all Vanilla MineCraft Passive Mobs |
+| $9.00 | Give the Streamer 60 Seconds of Creative Flight |
+| $12.50 | Spawn in a Draconic Tool Set |
+| $13.00 | Give Streamer 25 Million RF |
 
 
 Funny:
-- Spawn a Chicken, mounted by the Streamer                                $3.-
-- Trigger "What does the fox say" Song                                    $4.44
-- Songrequest                                                             $4.75
+| $3.00 | Spawn a Chicken, mounted by the Streamer |
+| $4.44 | Trigger "What does the fox say" Song |
+| $4.75 | Songrequest |
   - Note: Please add YouTube link (max 5 minutes) or provide Artist + Song name
-- Spawn 3 Super fast Chickens                                             $4.50
+| $4.50 | 3 Super fast Chickens |
 
 Random:
-- Apply a Random Potion Effect                                            $4.20   (Lasts between 0.1 Second's and 60 Seconds)
-- Trigger a Bat Bomb (Spawns 20 Bats)                                     $5.75
-- Spawn a Snowman                                                         $6.-
-- Spawn 7 Pink Sheep                                                      $6.50
-- Teleport the Streamer to random location!                               $35.-
+| $4.20 | Apply a Random Potion Effect |
+   (Lasts between 0.1 Second's and 60 Seconds)
+| $5.75 | Trigger a Bat Bomb (Spawns 20 Bats) |
+| $6.00 | Spawn a Snowman |
+| $6.50 | Spawn 7 Pink Sheep |
+| $35.00 | Teleport the Streamer to random location!                               
 
-Lucky Blocks:
-- Place 1 Lucky Block                                                     $5.-
-- Place 1 Very Lucky Block & 1 Very Unlucky Block                         $10.-
-- Place 1 Lucky Block, 2 Very Lucky Blocks & 2 Very Unlucky Blocks        $20.-
+Lucky |
+| $5.00 | Place 1 Lucky Block |
+| $10.00 | Place 1 Very Lucky Block & 1 Very Unlucky Block |
+| $20.00 | Place 1 Lucky Block, 2 Very Lucky Blocks & 2 Very Unlucky Blocks |
 
 Damaging:
-- Spawn a Random Mob                                                      $4.99
-- Strike the Streamer with Lighting                                       $6.66
-- Set Streamers Health to Random Value                                    $7.-
-- Spawn in 3 Witches                                                      $15.-
-- Spawn in 5 Baby Zombie Pigmen                                           $17.50
-- Spawn in a Ghast Riding a Giant Zombie                                  $30.-
-- Spawn in a Powered Creeper                                              $37.50
-- Kill the Streamer                                                       $60.-
-- Spawn a Wither                                                          $75.-
-- Clear the Streamers Inventory                                           $100.-
-- Teleport Streamer to Void                                               $125.-
-- Spawn in a Ender Dragon                                                 $250.-
-- Place a Fully Armed Primed NUKE                                         $325.-
+| $4.99 | Spawn a Random Mob |
+| $6.66 | Strike the Streamer with Lighting |
+| $7.00 | Set Streamers Health to Random Value |
+| $15.00 | Spawn in 3 Witches |
+| $17.50 | Spawn in 5 Baby Zombie Pigmen |
+| $30.00 | Spawn in a Ghast Riding a Giant Zombie |
+| $37.50 | Spawn in a Powered Creeper |
+| $60.00 | Kill the Streamer |
+| $75.00 | Spawn a Wither |
+| $100.00 | Clear the Streamers Inventory |
+| $125.00 | Teleport Streamer to Void |
+| $250.00 | Spawn in a Ender Dragon |
+| $325.00 | Place a Fully Armed Primed NUKE |
 
 Sale:
-- Trigger 10% sale for 10 Min                                           $25.-   (Everything is 10% Cheaper)
-- Trigger 25% Sale for 10 Min                                           $40.-   (Everything is 25% Cheaper)
-- Trigger 50% sale for 10 Min                                           $80.-   (Everything is 50% Cheaper)
-- Trigger 75% sale for 10 Min                                             $150.-  (Everything is 75% Cheaper)
-- Trigger 90% sale for 10 Min                                             $200.-  (Everything is 90% Cheaper)
+| $25.00 | Trigger 10% sale for 10 Min |
+| $40.00 | Trigger 25% Sale for 10 Min |
+| $80.00 | Trigger 50% sale for 10 Min |
+| $150.00 | Trigger 75% sale for 10 Min |
+| $200.00 | Trigger 90% sale for 10 Min |
