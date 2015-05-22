@@ -5,6 +5,8 @@ Donation links:
 - [Nite97m](https://imraising.tv/u/nitehawk)
 - [FavreMySabre](http://www.supportthestream.com/u/favremysabre)
 - [CoachWrayMC](https://imraising.tv/u/coachwraymc)
+- [Kaya](http://www.supportthestream.com/u/kaya)
+- [ElderBiscuit](https://streamtip.com/t/elderbiscuit)
 
 Budget:
 
