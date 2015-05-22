@@ -7,6 +7,7 @@ Donation links:
 - [CoachWrayMC](https://imraising.tv/u/coachwraymc)
 
 Budget:
+
 | Price | Effect |
 | ----- | ------ |
 | $1.00 | Random Item |
@@ -15,7 +16,9 @@ Budget:
 | $1.50 | Kick stramer from server |
 | $2.00 | Random Weather Change |
 
+
 Helpful:
+
 | Price | Effect |
 | ----- | ------ |
 | $3.50 | Give a stack of food |
@@ -31,32 +34,36 @@ Helpful:
 
 
 Funny:
+
 | Price | Effect |
 | ----- | ------ |
 | $3.00 | Spawn a Chicken, mounted by the Streamer |
 | $4.44 | Trigger "What does the fox say" Song |
-| $4.75 | Songrequest |
-  - Note: Please add YouTube link (max 5 minutes) or provide Artist + Song name
+| $4.75 | Song Request - Max 5 minutes - include youtube link or Artist + Song name |
 | $4.50 | 3 Super fast Chickens |
 
 Random:
+
 | Price | Effect |
 | ----- | ------ |
-| $4.20 | Apply a Random Potion Effect |
-   (Lasts between 0.1 Second's and 60 Seconds)
+| $4.20 | Apply a Random Potion Effect that lasts between 0.1 second and 60 seconds |
 | $5.75 | Trigger a Bat Bomb (Spawns 20 Bats) |
 | $6.00 | Spawn a Snowman |
 | $6.50 | Spawn 7 Pink Sheep |
 | $35.00 | Teleport the Streamer to random location!                               
 
+
 Lucky:
+
 | Price | Effect |
 | ----- | ------ |
 | $5.00 | Place 1 Lucky Block |
 | $10.00 | Place 1 Very Lucky Block & 1 Very Unlucky Block |
 | $20.00 | Place 1 Lucky Block, 2 Very Lucky Blocks & 2 Very Unlucky Blocks |
 
+
 Damaging:
+
 | Price | Effect |
 | ----- | ------ |
 | $4.99 | Spawn a Random Mob |
@@ -73,7 +80,9 @@ Damaging:
 | $250.00 | Spawn in a Ender Dragon |
 | $325.00 | Place a Fully Armed Primed NUKE |
 
+
 Sale:
+
 | Price | Effect |
 | ----- | ------ |
 | $25.00 | Trigger 10% sale for 10 Min |
