@@ -7,7 +7,6 @@ Donation links:
 - [CoachWrayMC](https://imraising.tv/u/coachwraymc)
 
 Budget:
-
 | Price | Effect |
 | ----- | ------ |
 | $1.00 | Random Item |
@@ -17,6 +16,8 @@ Budget:
 | $2.00 | Random Weather Change |
 
 Helpful:
+| Price | Effect |
+| ----- | ------ |
 | $3.50 | Give a stack of food |
 | $4.00 | Place a Jukebox + Spawn a Record |
 | $5.50 | Spawn a Enchanted Leather Armour Set |
@@ -30,6 +31,8 @@ Helpful:
 
 
 Funny:
+| Price | Effect |
+| ----- | ------ |
 | $3.00 | Spawn a Chicken, mounted by the Streamer |
 | $4.44 | Trigger "What does the fox say" Song |
 | $4.75 | Songrequest |
@@ -37,6 +40,8 @@ Funny:
 | $4.50 | 3 Super fast Chickens |
 
 Random:
+| Price | Effect |
+| ----- | ------ |
 | $4.20 | Apply a Random Potion Effect |
    (Lasts between 0.1 Second's and 60 Seconds)
 | $5.75 | Trigger a Bat Bomb (Spawns 20 Bats) |
@@ -44,12 +49,16 @@ Random:
 | $6.50 | Spawn 7 Pink Sheep |
 | $35.00 | Teleport the Streamer to random location!                               
 
-Lucky |
+Lucky:
+| Price | Effect |
+| ----- | ------ |
 | $5.00 | Place 1 Lucky Block |
 | $10.00 | Place 1 Very Lucky Block & 1 Very Unlucky Block |
 | $20.00 | Place 1 Lucky Block, 2 Very Lucky Blocks & 2 Very Unlucky Blocks |
 
 Damaging:
+| Price | Effect |
+| ----- | ------ |
 | $4.99 | Spawn a Random Mob |
 | $6.66 | Strike the Streamer with Lighting |
 | $7.00 | Set Streamers Health to Random Value |
@@ -65,6 +74,8 @@ Damaging:
 | $325.00 | Place a Fully Armed Primed NUKE |
 
 Sale:
+| Price | Effect |
+| ----- | ------ |
 | $25.00 | Trigger 10% sale for 10 Min |
 | $40.00 | Trigger 25% Sale for 10 Min |
 | $80.00 | Trigger 50% sale for 10 Min |
