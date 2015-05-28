@@ -43,6 +43,7 @@ Funny:
 | $4.44 | Trigger "What does the fox say" Song |
 | $4.75 | Song Request - Max 5 minutes - include youtube link or Artist + Song name |
 | $4.50 | 3 Super fast Chickens |
+| $11.00 | Demorph streamer |
 
 Random:
 
