@@ -30,7 +30,6 @@ Helpful:
 | $6.95 | Spawn a Variety of Horses |
 | $7.50 | Spawn in a Draconic Armour Set |
 | $8.00 | Spawn all Vanilla MineCraft Passive Mobs |
-| $9.00 | Give the Streamer 60 Seconds of Creative Flight |
 | $12.50 | Spawn in a Draconic Tool Set |
 | $13.00 | Give Streamer 25 Million RF |
 
@@ -73,6 +72,7 @@ Damaging:
 | $4.99 | Spawn a Random Mob |
 | $6.66 | Strike the Streamer with Lighting |
 | $7.00 | Set Streamers Health to Random Value |
+| $9.00 | Spawn 2 angry crabs |
 | $15.00 | Spawn in 3 Witches |
 | $17.50 | Spawn in 5 Baby Zombie Pigmen |
 | $30.00 | Spawn in a Ghast Riding a Giant Zombie |
