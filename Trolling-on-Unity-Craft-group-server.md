@@ -26,7 +26,6 @@ Helpful:
 | ----- | ------ |
 | $3.50 | Give a stack of food |
 | $4.00 | Place a Jukebox + Spawn a Record |
-| $5.50 | Spawn a Enchanted Leather Armour Set |
 | $6.75 | Spawn a Villager |
 | $6.95 | Spawn a Variety of Horses |
 | $7.50 | Spawn in a Draconic Armour Set |
@@ -44,6 +43,7 @@ Funny:
 | $4.44 | Trigger "What does the fox say" Song |
 | $4.75 | Song Request - Max 5 minutes - include youtube link or Artist + Song name |
 | $4.50 | 3 Super fast Chickens |
+| $5.50 | Crazy Cat Lady |
 | $11.00 | Demorph streamer |
 
 Random:
